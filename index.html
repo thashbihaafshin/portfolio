@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    
+    <!-- link to the external css file -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Embedded css fro styling the layout and the content -->
+
+<style>
+  
+  section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    max-width: 1100px;
+    margin: 100px auto;
+    padding: 30px;
+    background: pink;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+  }
+
+  .intro-text {
+    flex: 1;
+    text-align: left;
+  }
+
+  .intro-text h1 {
+    font-size: 34px;
+    margin-bottom: 20px;
+    color: black;
+  }
+
+  .interest-tag {
+    font-size: 18px;
+    font-weight: 500;
+    color: black;
+    margin-bottom: 25px;
+  }
+
+  .profile-pic img {
+    width: 220px; 
+    height: 220px;
+    border-radius: 50%;
+    object-fit: cover;
+    box-shadow: 0 6px 15px #f3a3ba; 
+  }
+
+</style>
+
+</head>
+<body>
+
+   <nav>
+    <a href="index.html">Home</a> |
+  <a href="about.html">About</a> |
+  <a href="works.html">Works</a> |
+  <a href="contact.html">Contact</a> 
+</nav>
+<hr>
+
+<section>
+  <div class="intro-text">
+    <h1>Hello, This is Thashbiha</h1>
+    <h3 class="interest-tag">AI & Data Science Enthusiast | Flutter Learner | Tech Explorer</h3>
+
+    <!-- Inline css for styling the paragraph -->
+    <p style="font-size: 16px;
+              line-height: 1.7;
+              color: black;">
+      I am a BTech student in Artificial Intelligence and Data Science with a passion for building smart, user-friendly solutions. 
+      I enjoy exploring cutting-edge technologies, experimenting with innovative projects, and finding creative ways to solve real-world problems. 
+      My journey so far includes working on mobile app interfaces, dashboards for data analysis, and innovative IoT-based prototypes.
+      Beyond coding, I love learning about emerging tech trends and brainstorming impactful ideas for the future.
+    </p>
+
+  </div>
+  <div class="profile-pic">
+    <img src="WhatsApp Image 2025-07-29 at 7.32.55 PM (1).jpeg" alt="profilepic">
+  </div>
+
+</section>
+</body>
+</html>
